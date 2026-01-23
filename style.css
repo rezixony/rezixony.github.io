@@ -1,0 +1,180 @@
+* {
+  font-family: 'Montserrat', sans-serif;
+  box-sizing: border-box; /* Helps padding/margins */
+}
+
+body {
+  margin: 20;
+  line-height: 1.5;
+  color: #333;
+  padding-top: 230px; /* Reserves header + nav space */
+}
+
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 400;
+  margin: 0 0 0.5rem;
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  margin: 0 0 1rem;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+header {
+  position: absolute; /* "Pin" header above body padding */
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 2rem 2rem 1rem;
+  background: white; /* Matches nav */
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  padding: 10px 20px; /* Slightly less tall */
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #007bff; /* Blue hover */
+}
+
+nav {
+  text-align: right;
+  top: 175px;
+  width: 100%;
+  z-index: 10; /* Bumped up "just in case" */
+  padding-right: 60px;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.section {
+  max-width: 1000px;
+  margin: 0 auto 2rem;
+  padding: 0rem 2rem;
+  scroll-margin-top: 200px; /* Smooth scroll offset for fixed nav */
+}
+
+p {
+  font-size: 1.1rem;
+  width: 70%;
+}
+
+#company{
+    font-weight: 500;
+}
+
+#years {
+    font-style: italic;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.skill-category h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  margin: 0 0 1rem 0;
+  color: #242f3b; /* Blue accent */
+}
+
+.skill-category ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skill-category li {
+  padding: 0.5rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.skill-category li::before {
+  content: "▸";
+  color: #242f3b;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  border-radius: 50px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  white-space: nowrap; /* No line breaks */
+}
+
+.contact-link:hover {
+  background: rgba(0, 123, 255, 0.2);
+  border-color: #007bff;
+  color: #007bff;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+}
+
+.contact-link i {
+  font-size: 1.4rem;
+  width: 1.6rem; /* Consistent alignment */
+}
+
+@media (max-width: 768px) {
+  .contact-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .contact-link {
+    padding: 0.875rem 1.25rem;
+    width: 100%;
+    max-width: 300px;
+    justify-content: center;
+  }
+}
